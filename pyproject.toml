@@ -3,7 +3,7 @@ name = "flask-vitals"
 version = "0.1.1"
 description = "Drop-in Flask health blueprint: /healthz + /readyz, ready for Huginn / UptimeRobot-style monitoring."
 readme = "README.md"
-authors = [{ name = "Clara Vanacker", email = "claravanacker27@gmail.com" }]
+authors = [{ name = "Clara Allioli", email = "claravanacker27@gmail.com" }]
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.13"
