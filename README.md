@@ -29,7 +29,7 @@ app.register_blueprint(vitals())
 
 …and now `GET /healthz` and `GET /readyz` answer exactly the way orchestrators
 (Kubernetes), load balancers, and external monitors
-([Huginn](https://github.com/ClaraVnk/huginn), UptimeRobot, Uptime Kuma) expect.
+(Huginn, UptimeRobot, Uptime Kuma) expect.
 
 ## ✨ Features
 
@@ -123,4 +123,4 @@ Issues and PRs are welcome! Keep it small and tested:
 
 ## 📄 License
 
-[MIT](LICENSE) © Clara Vanacker
+[MIT](LICENSE) © Clara Allioli
